@@ -37,7 +37,6 @@ const int MOD = 998244353;
       }
     }
 
-
     vector<vector<long long>> dp2(T2 + 1, vector<long long>(L + 1, 0));
     dp2[0][0] = 1;
     for (int i = 0; i < T2; i++) {
