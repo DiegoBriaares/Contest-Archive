@@ -154,4 +154,4 @@ using namespace std;
     cout << ones;
   }
 
-  /* This one is Accepted, and it should not under the typical recursive stack limits; because the bipartite check and the minimum-side-size addition is recursive (dfs) rather than iterative (bfs). The reason is ththat the test cases do not form very deep graphs; it would enhance the test cases to form such big graphs. */
+  /* This one is Accepted, and it should not under the typical recursive stack limits; because the bipartite check and the minimum-side-size addition is recursive (dfs) rather than iterative (bfs), and the test cases do not form very deep graphs; it would enhance the test cases to form such deep graphs. */
